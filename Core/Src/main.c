@@ -185,7 +185,7 @@ int main(void)
   // dma request
   USART2->CR1 |= (1 << 4); //ENABLE IDLE LINE INTRUPT IDLEIE
   ADC1->CR2   |= (1 << 8) | (1 << 9);
-  USART2->CR3 |= (1 << 7);
+  USART2->CR3 |= (1 << 6);//DMA request
   NVIC_SetPriority(DMA1_Stream6_IRQn, 5); // Set a safe priority for RTOS (5 to 15)
   NVIC_EnableIRQ(DMA1_Stream6_IRQn);      // Unlocks the gate!
 

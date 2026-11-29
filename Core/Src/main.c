@@ -92,7 +92,7 @@ void DMA_Init(void){
 	 RCC->AHB1ENR |= (1 << 21) | (1 << 22);
 	 RCC->APB2ENR |= (1 << 8);
 	DMA2_Stream0->CR &= ~(1 << 0);
-	//WAIT TILL DAM DISABLE
+	//WAIT TILL DMA DISABLE
 	while(DMA2_Stream0->CR & (1 << 0));
 
 	DMA2_Stream0 -> CR |= (1 << 13)|(1 << 11);
